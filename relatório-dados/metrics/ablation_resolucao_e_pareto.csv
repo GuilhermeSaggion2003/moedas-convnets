@@ -1,0 +1,7 @@
+Configuracao,Modelo,Resolucao,Val_Acc_Melhor (%),Acuracia_Top1 (%),Macro_F1 (%),Params (M),Tamanho (MB),Latencia_CPU_ms,Latencia_GPU_ms
+ResNet-18 (Baseline) (224×224),ResNet-18 (Baseline),224×224,99.78,98.92,98.93,11.179,42.72,32.11,4.95
+MobileNetV3-Large (224×224),MobileNetV3-Large,224×224,98.91,96.1,96.16,4.208,16.26,21.29,6.25
+ShuffleNetV2 (1.0x) (224×224),ShuffleNetV2 (1.0x),224×224,98.47,96.32,96.35,1.259,4.97,20.89,6.44
+ResNet-18 (Baseline) (128×128),ResNet-18 (Baseline),128×128,99.34,98.48,98.5,11.179,42.72,15.17,3.86
+MobileNetV3-Large (128×128),MobileNetV3-Large,128×128,97.59,95.45,95.48,4.208,16.26,13.39,6.19
+ShuffleNetV2 (1.0x) (128×128),ShuffleNetV2 (1.0x),128×128,96.72,95.45,95.47,1.259,4.97,11.66,6.37

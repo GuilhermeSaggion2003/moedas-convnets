@@ -1,0 +1,41 @@
+Modelo,Arquivo,Rotulo,Predita,Confianca (%)
+ResNet-18 (Baseline),100_1477195020.jpg,100¢,25¢,98.99
+ResNet-18 (Baseline),5_1477146732.jpg,5¢,50¢,70.83
+ResNet-18 (Baseline),5_1477146798.jpg,5¢,50¢,55.71
+ResNet-18 (Baseline),5_1477188558.jpg,5¢,10¢,57.16
+ResNet-18 (Baseline),5_1477188564.jpg,5¢,25¢,71.97
+MobileNetV3-Large,10_1477288872.jpg,10¢,5¢,50.83
+MobileNetV3-Large,10_1477289016.jpg,10¢,25¢,57.5
+MobileNetV3-Large,100_1477154898.jpg,100¢,25¢,54.13
+MobileNetV3-Large,100_1477195020.jpg,100¢,50¢,69.61
+MobileNetV3-Large,25_1477191456.jpg,25¢,10¢,51.32
+MobileNetV3-Large,25_1477192038.jpg,25¢,5¢,64.38
+MobileNetV3-Large,25_1477192098.jpg,25¢,5¢,85.64
+MobileNetV3-Large,25_1477285836.jpg,25¢,5¢,48.45
+MobileNetV3-Large,25_1477287270.jpg,25¢,5¢,77.02
+MobileNetV3-Large,5_1477146732.jpg,5¢,50¢,98.88
+MobileNetV3-Large,5_1477189350.jpg,5¢,10¢,61.58
+MobileNetV3-Large,5_1477189386.jpg,5¢,10¢,78.83
+MobileNetV3-Large,5_1477189416.jpg,5¢,10¢,52.7
+MobileNetV3-Large,5_1477290222.jpg,5¢,10¢,58.47
+MobileNetV3-Large,5_1477291998.jpg,5¢,10¢,61.26
+MobileNetV3-Large,5_1477292064.jpg,5¢,10¢,82.12
+MobileNetV3-Large,5_1477292088.jpg,5¢,10¢,75.53
+MobileNetV3-Large,5_1477292112.jpg,5¢,10¢,91.87
+ShuffleNetV2 (1.0x),10_1477288134.jpg,10¢,50¢,30.04
+ShuffleNetV2 (1.0x),10_1477288716.jpg,10¢,5¢,46.1
+ShuffleNetV2 (1.0x),10_1477288890.jpg,10¢,5¢,41.61
+ShuffleNetV2 (1.0x),10_1477289016.jpg,10¢,25¢,54.47
+ShuffleNetV2 (1.0x),10_1477289268.jpg,10¢,5¢,54.0
+ShuffleNetV2 (1.0x),25_1477285638.jpg,25¢,5¢,36.33
+ShuffleNetV2 (1.0x),25_1477287270.jpg,25¢,100¢,62.8
+ShuffleNetV2 (1.0x),5_1477146732.jpg,5¢,50¢,87.4
+ShuffleNetV2 (1.0x),5_1477146798.jpg,5¢,25¢,33.43
+ShuffleNetV2 (1.0x),5_1477189056.jpg,5¢,25¢,62.15
+ShuffleNetV2 (1.0x),5_1477189350.jpg,5¢,10¢,54.33
+ShuffleNetV2 (1.0x),5_1477290282.jpg,5¢,10¢,64.56
+ShuffleNetV2 (1.0x),5_1477290318.jpg,5¢,10¢,53.88
+ShuffleNetV2 (1.0x),5_1477292088.jpg,5¢,10¢,76.7
+ShuffleNetV2 (1.0x),5_1477292094.jpg,5¢,10¢,60.94
+ShuffleNetV2 (1.0x),5_1477292112.jpg,5¢,10¢,42.85
+ShuffleNetV2 (1.0x),5_1477292118.jpg,5¢,10¢,48.56

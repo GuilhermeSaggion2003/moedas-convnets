@@ -1,0 +1,22 @@
+# Datasets (imagens brutas e particionadas)
+data/
+
+# Pesos de modelos e artefatos de teste local antigos
+*.pt
+*.pth
+*.ckpt
+reports/
+
+# Python / Jupyter
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# Sistema Operacional
+.DS_Store
+Thumbs.db
+desktop.ini
